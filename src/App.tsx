@@ -13,12 +13,8 @@ import {
   X,
   Send,
   ChevronDown,
-  Star,
-  Users,
-  Zap,
   Shield,
   Train,
-  Plane,
   Search,
   MapPinned,
   CircleDot,
@@ -998,78 +994,6 @@ const CoverageSection = () => {
             +57 autres wilayas
           </motion.div>
         </motion.div>
-      </div>
-    </section>
-  )
-}
-
-// Testimonials Section
-const TestimonialsSection = () => {
-  const testimonials = [
-    {
-      name: 'Fatima Z.',
-      role: 'Étudiante à Alger',
-      text: "Cette application a complètement changé ma façon de me déplacer. Les mises à jour en temps réel me font gagner beaucoup de temps chaque jour !",
-      rating: 5
-    },
-    {
-      name: 'Karim B.',
-      role: 'Voyageur d\'Affaires',
-      text: "En tant que commercial qui voyage beaucoup entre les wilayas, Qsafecity est devenu indispensable. L'assistant IA est brillant !",
-      rating: 5
-    },
-    {
-      name: 'Amina M.',
-      role: 'Touriste de Constantine',
-      text: "Naviguer dans les transports publics était intimidant. Qsafecity a rendu le voyage incroyablement facile et sans stress.",
-      rating: 5
-    }
-  ]
-
-  return (
-    <section className="testimonials">
-      <div className="container">
-        <motion.div
-          className="section-header"
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-        >
-          <span className="section-tag">Témoignages</span>
-          <h2 className="section-title">
-            Aimé par les <span className="gradient-text">Voyageurs Algériens</span>
-          </h2>
-        </motion.div>
-
-        <div className="testimonials-grid">
-          {testimonials.map((item, i) => (
-            <motion.div
-              key={i}
-              className="testimonial-card"
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: i * 0.15 }}
-            >
-              <div className="testimonial-rating">
-                {[...Array(item.rating)].map((_, j) => (
-                  <Star key={j} size={18} fill="#F9C74F" stroke="#F9C74F" />
-                ))}
-              </div>
-              <p className="testimonial-text">"{item.text}"</p>
-              <div className="testimonial-author">
-                <div className="author-avatar">
-                  <Users size={20} />
-                </div>
-                <div className="author-info">
-                  <span className="author-name">{item.name}</span>
-                  <span className="author-role">{item.role}</span>
-                </div>
-              </div>
-            </motion.div>
-          ))}
-        </div>
       </div>
     </section>
   )
